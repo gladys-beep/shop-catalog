@@ -35,13 +35,13 @@ API digunakan untuk mengambil data produk berupa nama, gambar, harga, kategori, 
 ## 📸 Screenshot Aplikasi
 
 ### 1. Loading State
-![Loading State](screenshots/loading.png)
+<img width="590" height="1280" alt="loading " src="https://github.com/user-attachments/assets/16d29b16-4dd0-4d05-91f7-4102c34e2a56" />
 
 ### 2. Success State
-![Success State](screenshots/success.png)
+<img width="590" height="1280" alt="success " src="https://github.com/user-attachments/assets/51f08ba4-7048-4eb1-869c-8ef58040e277" />
 
 ### 3. Error State
-![Error State](screenshots/error.png)
+<img width="590" height="1280" alt="error " src="https://github.com/user-attachments/assets/989bc089-f3e6-41cb-b96b-77ac97d172a2" />
 
 ## 🚀 Cara Menjalankan Aplikasi
 
