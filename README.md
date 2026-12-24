@@ -1,4 +1,4 @@
-# 🛒 ShopCatalog Pro
+# 🛒 ShopCatalog
 
 Aplikasi katalog produk berbasis React Native Expo yang mengambil data produk dari FakeStore API. Aplikasi ini memungkinkan pengguna melihat daftar produk, mencari produk, memfilter berdasarkan kategori, mengurutkan harga, dan melihat detail produk.
 
