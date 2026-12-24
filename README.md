@@ -91,7 +91,7 @@ API digunakan untuk mengambil data produk berupa nama, gambar, harga, kategori, 
 
 https://snack.expo.dev/@gladys_expo/shop-catalog
 
-## Link Google Docs TP20
+## Link Google Docs TP22
 https://docs.google.com/document/d/1xeNCO5cYLUvfeJlO54nixXLVPVJGgTrB2XBOCbyRC24/edit?usp=sharing
 
 ## 👩‍💻 Informasi Pengembang
