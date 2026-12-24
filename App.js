@@ -40,25 +40,31 @@ export default function App() {
       setError(null);
 
       const response = await axios.get(
-        'https://fakestoreapi.com/products'
+        'https://fakestoreapi.com/products',
+        {
+          timeout: 10000,
+        }
       );
 
-      // JEDA 3 DETIK UNTUK MEMPERLIHATKAN LOADING
+      // JEDA 3 DETIK UNTUK SCREENSHOT LOADING
       if (showLoader) {
-        await new Promise((resolve) => setTimeout(resolve, 3000));
+        await new Promise((resolve) =>
+          setTimeout(resolve, 3000)
+        );
       }
 
       setProducts(response.data);
 
     } catch (err) {
+      console.log('API Error:', err.message);
+
       setError(
         'Gagal memuat produk. Periksa koneksi internetmu.'
       );
 
     } finally {
-      if (showLoader) {
-        setLoading(false);
-      }
+      setLoading(false);
+      setRefreshing(false);
     }
   }
 
@@ -70,12 +76,7 @@ export default function App() {
   // ===== PULL TO REFRESH =====
   async function onRefresh() {
     setRefreshing(true);
-
-    try {
-      await fetchProducts(false);
-    } finally {
-      setRefreshing(false);
-    }
+    await fetchProducts(false);
   }
 
   // ===== KATEGORI =====
