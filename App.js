@@ -18,7 +18,6 @@ import {
 import axios from 'axios';
 
 export default function App() {
-
   // ===== STATE UTAMA =====
   const [products, setProducts] = useState([]);
   const [loading, setLoading] = useState(true);
@@ -43,6 +42,11 @@ export default function App() {
       const response = await axios.get(
         'https://fakestoreapi.com/products'
       );
+
+      // JEDA 3 DETIK UNTUK MEMPERLIHATKAN LOADING
+      if (showLoader) {
+        await new Promise((resolve) => setTimeout(resolve, 3000));
+      }
 
       setProducts(response.data);
 
@@ -116,10 +120,7 @@ export default function App() {
         />
 
         <View style={styles.cardInfo}>
-          <Text
-            style={styles.cardTitle}
-            numberOfLines={2}
-          >
+          <Text style={styles.cardTitle} numberOfLines={2}>
             {item.title}
           </Text>
 
@@ -242,6 +243,7 @@ export default function App() {
                     selectedCategory === category &&
                       styles.categoryTextActive,
                   ]}
+                  numberOfLines={1}
                 >
                   {category}
                 </Text>
